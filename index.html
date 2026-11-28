@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информационно-консультационные услуги — Жбанков В. Л. (Самозанятый НПД)</title>
+  <meta name="description" content="Индивидуальные онлайн-консультации по разбору жизненных ситуаций, нумерологическому и астрологическому анализу личности, подготовка персональных письменных PDF-отчётов. Самозанятый Жбанков В. Л., ИНН 673208057355.">
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #1e2430;
+      --muted: #5a6475;
+      --accent: #2c4a7c;
+      --accent-soft: #eef3fb;
+      --gold: #a67c37;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .brand { font-weight: 700; font-size: 17px; color: var(--accent); text-decoration: none; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); }
+    .hero {
+      padding: 48px 0 36px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 32px; line-height: 1.25; margin: 0 0 14px; color: var(--ink); }
+    .lead { font-size: 17px; color: var(--muted); max-width: 760px; margin: 0 0 22px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+    section { padding: 28px 0; }
+    h2 { font-size: 24px; margin: 0 0 16px; color: var(--ink); }
+    h3 { font-size: 17px; margin: 0 0 8px; color: var(--ink); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card p { margin: 0 0 14px; font-size: 14.5px; color: var(--muted); }
+    .price { font-size: 21px; font-weight: 700; color: var(--accent); }
+    .price small { font-size: 13px; font-weight: 500; color: var(--muted); display: block; margin-top: 2px; }
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .step-num {
+      display: inline-flex;
+      width: 28px; height: 28px;
+      align-items: center; justify-content: center;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .step p { margin: 0; font-size: 14px; color: var(--muted); }
+    .legal h3 { margin-top: 18px; font-size: 16px; }
+    .legal p, .legal li { font-size: 14px; color: var(--muted); }
+    .legal ul { padding-left: 20px; margin: 6px 0 12px; }
+    .disclaimer {
+      background: #fffbeb;
+      border: 1px solid #f3dfb0;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 13.5px;
+      color: #5c4813;
+      margin-top: 16px;
+    }
+    footer {
+      margin-top: 32px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 28px 0 36px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .footer-grid strong { color: var(--ink); display: block; margin-bottom: 6px; }
+    a { color: var(--accent); }
+    @media (max-width: 640px) {
+      h1 { font-size: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Консультационный кабинет · В. Л. Жбанков</a>
+      <nav class="nav-links">
+        <a href="#services">Услуги и цены</a>
+        <a href="#payment">Оплата и сроки</a>
+        <a href="#offer">Публичная оферта</a>
+        <a href="#privacy">Политика ПДн</a>
+        <a href="#contacts">Реквизиты и контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <span class="badge">Самозанятый (плательщик НПД) · Работа по всей России онлайн</span>
+      <h1>Индивидуальные информационно-консультационные услуги и письменные аналитические разборы</h1>
+      <p class="lead">
+        Персональный анализ жизненных ситуаций, отношений и самопознания с применением методик нумерологии,
+        астрологического анализа, архетипических систем и психологического ориентирования.
+        Результаты предоставляются в формате подробного индивидуального письменного отчёта (PDF) и текстовых рекомендаций.
+      </p>
+      <div class="hero-meta">
+        <span><strong>Исполнитель:</strong> Жбанков Вадим Леонидович (НПД)</span>
+        <span><strong>ИНН:</strong> 673208057355</span>
+        <span><strong>Формат:</strong> Онлайн (PDF-отчёт и переписка)</span>
+        <span><strong>Чеки:</strong> Официальный чек ФНС «Мой налог»</span>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Услуги и стоимость (Прайс-лист)</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Экспресс-разбор ситуации</h3>
+            <p>Краткий индивидуальный письменный разбор одного вопроса по исходным данным клиента с практическими рекомендациями в формате PDF.</p>
+          </div>
+          <div class="price">1 500 ₽ <small>Льготный / базовый формат: от 500 ₽ до 1 500 ₽</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Полный аналитический и нумерологический разбор</h3>
+            <p>Подробный персональный PDF-отчёт: анализ личности, ключевых факторов ситуации, динамики отношений/целей, ответы на все вопросы клиента.</p>
+          </div>
+          <div class="price">3 000 ₽ <small>Срок подготовки: 3–24 часа</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Базовая программа сопровождения</h3>
+            <p>Углублённый разбор выбранной сферы жизни, индивидуальный пошаговый план действий, письменный отчёт и серия уточняющих ответов.</p>
+          </div>
+          <div class="price">7 500 ₽ <small>Возможна поэтапная оплата</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Стандартная программа разбора и сопровождения</h3>
+            <p>Комплексный многофакторный разбор сложной жизненной или семейной ситуации, подробные письменные отчёты и текстовая обратная связь.</p>
+          </div>
+          <div class="price">14 500 ₽ <small>Возможна поэтапная оплата</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Расширенная программа глубокого анализа</h3>
+            <p>Поэтапное аналитическое сопровождение по нескольким жизненным направлениям (отношения, карьера, личные ресурсы) с серией PDF-отчётов.</p>
+          </div>
+          <div class="price">21 000 ₽ <small>Возможна поэтапная оплата</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Индивидуальный комплексный курс сопровождения</h3>
+            <p>Максимально детальный разбор всех ключевых вопросов клиента, пошаговые письменные рекомендации, корректировка стратегии и поддержка в чате.</p>
+          </div>
+          <div class="price">30 000 ₽ <small>Возможна поэтапная оплата</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Годовое информационное сопровождение (365 дней)</h3>
+            <p>Длительное персональное консультационное сопровождение в течение 12 месяцев: регулярные письменные разборы, планирование и текстовые консультации.</p>
+          </div>
+          <div class="price">85 000 – 125 000 ₽ <small>Условия и поэтапный график согласуются индивидуально</small></div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Дополнительная письменная консультация / этап</h3>
+            <p>Повторное обращение, уточняющий тематический разбор или отдельный согласованный этап в рамках выбранной программы.</p>
+          </div>
+          <div class="price">от 500 ₽ <small>Точная стоимость согласуется до выставления счёта</small></div>
+        </article>
+      </div>
+
+      <div class="disclaimer">
+        <strong>Важное уведомление (18+):</strong> Все услуги носят исключительно информационно-консультационный,
+        аналитический и культурно-досуговый характер (самопознание и личностное ориентирование).
+        Услуги не являются медицинской, психотерапевтической, юридической или финансовой деятельностью, не заменяют
+        обращение к профильным врачам и специалистам и не предполагают гарантий наступления конкретных событий.
+      </div>
+    </section>
+
+    <section id="payment">
+      <h2>Порядок оплаты, получения услуг и возврата</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Согласование запроса</h3>
+          <p>Клиент описывает свой запрос в мессенджере или по электронной почте, после чего согласуется объём и точная стоимость консультации.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Оплата по ссылке ЮKassa</h3>
+          <p>Исполнитель формирует персональную платёжную ссылку (счёт). Оплата доступна через СБП, SberPay, T-Pay, ЮMoney или банковской картой РФ (Мир, Visa, Mastercard).</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Официальный чек</h3>
+          <p>После успешной оплаты автоматически формируется фискальный чек плательщика НПД (ФНС «Мой налог») и направляется клиенту.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Получение PDF-отчёта</h3>
+          <p>Индивидуальный письменный отчёт в формате PDF и рекомендации направляются клиенту в согласованный канал связи в срок от 3 до 48 часов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="offer" class="legal">
+      <h2>Публичная оферта на оказание информационно-консультационных услуг</h2>
+      <div class="box">
+        <p><strong>Редакция от 28 ноября 2026 года.</strong> Настоящий документ является официальным предложением (публичной офертой в соответствии со ст. 437 Гражданского кодекса РФ) физического лица — плательщика налога на профессиональный доход (самозанятого) <strong>Жбанкова Вадима Леонидовича</strong> (ИНН 673208057355), именуемого в дальнейшем «Исполнитель», заключить договор возмездного оказания информационно-консультационных услуг с любым дееспособным совершеннолетним физическим лицом («Заказчиком»).</p>
+
+        <h3>1. Предмет договора</h3>
+        <p>1.1. Исполнитель обязуется оказать Заказчику индивидуальные информационно-консультационные услуги (аналитический, нумерологический, астрологический и психологический разбор ситуации, подготовка письменного PDF-отчёта и текстовых рекомендаций в онлайн-формате), а Заказчик обязуется оплатить выбранную услугу.</p>
+        <p>1.2. Акцептом (полным и безоговорочным принятием) настоящей оферты является оплата выставленного Исполнителем счёта (платёжной ссылки).</p>
+
+        <h3>2. Стоимость, порядок оплаты и сроки</h3>
+        <p>2.1. Актуальные тарифы указаны в разделе «Услуги и стоимость» на настоящей странице. Конкретная стоимость фиксируется в персональном счёте до момента оплаты. Оплата производится в рублях РФ через платёжный сервис ЮKassa (банковские карты, СБП, SberPay, T-Pay, ЮMoney) без взимания дополнительных скрытых комиссий со стороны Исполнителя.</p>
+        <p>2.2. Срок подготовки индивидуального письменного отчёта составляет от 3 до 48 часов с момента поступления оплаты и получения всех необходимых исходных данных от Заказчика (если иной срок для длительных программ не согласован сторонами отдельно).</p>
+        <p>2.3. Услуга считается оказанной надлежащим образом в момент направления Заказчику готового индивидуального письменного отчёта (PDF) и/или проведения согласованной текстовой консультации.</p>
+
+        <h3>3. Порядок возврата денежных средств</h3>
+        <p>3.1. Заказчик вправе отказаться от услуги и запросить полный возврат денежных средств до момента начала подготовки индивидуального письменного отчёта Исполнителем.</p>
+        <p>3.2. В случае отказа от услуги в процессе её оказания (по длительным и поэтапным программам) возврат осуществляется пропорционально неоказанной части услуг за вычетом фактически выполненных и переданных Заказчику этапов.</p>
+        <p>3.3. Для оформления возврата Заказчик направляет обращение на электронную почту <a href="mailto:smolgu@gmail.com">smolgu@gmail.com</a> или по телефону +7 (911) 560-69-66 с указанием даты и суммы платежа. Срок рассмотрения заявления — до 3 рабочих дней; возврат средств производится на ту же банковскую карту или счёт, с которого была произведена оплата, в срок от 3 до 10 рабочих дней в зависимости от банка Заказчика.</p>
+
+        <h3>4. Ответственность и конфиденциальность</h3>
+        <p>4.1. Все сведения, переданные Заказчиком в ходе консультации, строго конфиденциальны и не передаются третьим лицам.</p>
+        <p>4.2. Заказчик подтверждает, что достиг возраста 18 лет, осознаёт информационно-консультационный характер услуг и принимает все жизненные решения самостоятельно.</p>
+      </div>
+    </section>
+
+    <section id="privacy" class="legal">
+      <h2>Политика обработки персональных данных</h2>
+      <div class="box">
+        <p>В соответствии с Федеральным законом № 152-ФЗ «О персональных данных» Исполнитель (Жбанков Вадим Леонидович, ИНН 673208057355) обрабатывает персональные данные Заказчика (имя, дата рождения, контактный телефон, адрес электронной почты, сведения, добровольно переданные в рамках запроса) исключительно в целях подготовки персональной консультации, связи с Заказчиком и направления фискального чека.</p>
+        <ul>
+          <li>Данные не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ (формирование чека НПД в ФНС, проведение платежа через платёжный сервис).</li>
+          <li>Заказчик вправе в любой момент отозвать согласие на обработку и потребовать удаления своих данных, направив письмо на адрес <a href="mailto:smolgu@gmail.com">smolgu@gmail.com</a>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Реквизиты Исполнителя</strong>
+        Жбанков Вадим Леонидович<br>
+        Статус: Самозанятый (плательщик НПД)<br>
+        ИНН: 673208057355<br>
+        Регион: г. Санкт-Петербург, РФ
+      </div>
+      <div>
+        <strong>Контакты для связи и обращений</strong>
+        Телефон: <a href="tel:+79115606966">+7 (911) 560-69-66</a><br>
+        Email: <a href="mailto:smolgu@gmail.com">smolgu@gmail.com</a><br>
+        Режим работы: ежедневно, 09:00–22:00 (МСК)
+      </div>
+      <div>
+        <strong>Способы оплаты</strong>
+        Защищённый приём платежей через ЮKassa:<br>
+        СБП, SberPay, T-Pay, Мир, Visa, Mastercard, ЮMoney.<br>
+        Фискальный чек ФНС «Мой налог» после каждой оплаты.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
